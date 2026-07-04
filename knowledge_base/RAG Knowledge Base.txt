@@ -1,0 +1,131 @@
+# JAMES Campus Knowledge Base
+
+## Identity
+
+### About JAMES
+JAMES is an AI-powered autonomous campus assistant developed by the AICCR Innovation Club at New Horizon College of Engineering. The robot helps students with campus navigation, answers questions about facilities, and assists in maintaining a clean campus environment.
+
+**Keywords:** JAMES, campus robot, AI assistant, autonomous robot, NHCE
+
+---
+
+## Services
+
+### Campus Wi-Fi
+Campus Wi-Fi is available across all academic blocks. Students can connect using their college login credentials.
+
+**Keywords:** Wi-Fi, internet, wireless network
+
+### College Bus Stop
+The college bus boarding and departure point is located near Gate 1. Bus schedules can be obtained from the Administrative Office.
+
+**Keywords:** bus stop, transport, bus boarding, Gate 1
+
+---
+
+## Campus Blocks
+
+### Netaji Subhas Chandra Bose Block
+Located near Gate 2 and opposite Nescafe. Houses the AI & ML Department, CSE Departments, Management Studies, and the Manthan Seminar Hall.
+
+**Keywords:** Netaji Block, AI & ML, CSE, Gate 2, Nescafe
+
+### Chhatrapati Shivaji Block
+Located near Gate 2. Contains Administrative Offices, Placement Cell, Data Science Department, Applied Sciences, and ISE Department.
+
+**Keywords:** Shivaji Block, administration, placements, ISE
+
+### Sir M. Visvesvaraya Block
+Located near the hostel area and Bhagat Singh Block. Contains the Tango Cafeteria and hostel facilities.
+
+**Keywords:** Visvesvaraya Block, Tango Cafeteria, hostel
+
+### Sardar Vallabhbhai Patel Block
+Located near the basketball court. Contains the Gym, NCC Office, Seminar Hall, and engineering departments.
+
+**Keywords:** Patel Block, gym, NCC, seminar hall
+
+### Amar Jawan Block
+Contains the Central Library, Digital Library, Reading Hall, Stationery Shop, Clinic, and Auditorium.
+
+**Keywords:** Amar Jawan Block, library, clinic, stationery, auditorium
+
+---
+
+## Food & Cafeterias
+
+### Umbrella Canteen (Udupi Cafeteria)
+Located between Bhagat Singh Block and Patel Block. Serves South Indian food and includes a Lassi Bar.
+
+### Nescafe
+Located opposite Netaji Block near Gate 2. Popular for coffee and snacks.
+
+### Munch Cafeteria
+Located near the playground. Offers snacks and Chinese food.
+
+### Tango Cafeteria
+Located inside Sir M. Visvesvaraya Block near the hostel area.
+
+---
+
+## Landmarks
+
+### Ganesha Temple
+Located immediately after entering Gate 1.
+
+### Indian Bank
+Located near Gate 1.
+
+---
+
+## Facilities
+
+### Playground
+Located near Gate 3. Includes student and faculty parking. Close to the Outdoor Gym and Munch Cafeteria.
+
+### Basketball Court
+Located in front of Patel Block.
+
+### Outdoor Gym
+Located beside the playground.
+
+### Washrooms
+Available on every floor of every academic block.
+
+### Drinking Water
+Available on the ground floor of most academic buildings.
+
+### Stationery Shop
+Located inside Amar Jawan Block.
+
+---
+
+## Hostels
+
+### Boys Hostel
+Located in Swami Vivekananda Block and Bhagat Singh Block.
+
+### Boys Hostel Mess
+Located in the basement of Swami Vivekananda Block.
+
+### Girls Hostel
+Located in Jhansi Ki Rani Block and Rani Chennamma Block.
+
+### Girls Hostel Mess
+Located inside Jhansi Ki Rani Block.
+
+---
+
+## Campus Gates
+
+### Gate 1
+Main entrance of the campus. Near the Ganesha Temple and Indian Bank.
+
+### Gate 2
+Provides access to the main academic blocks including Netaji Block and Shivaji Block.
+
+### Gate 3
+Located near the playground and connects to the service road.
+
+---
+This document is organized for Retrieval-Augmented Generation (RAG). Each section is self-contained, descriptive, and includes keywords to improve semantic retrieval by vector databases.

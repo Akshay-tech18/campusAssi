@@ -1,0 +1,10 @@
+silero-vad==6.2.1
+faster-whisper==1.1.1
+sentence-transformers==3.4.1
+chromadb==1.0.0
+edge-tts==7.1.0
+pypdf==5.4.0
+langchain-text-splitters==0.3.8
+sounddevice==0.5.1
+numpy==2.2.4
+requests==2.32.3
